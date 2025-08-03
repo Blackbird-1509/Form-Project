@@ -40,19 +40,19 @@ export default function Home() {
       />
     )
   }
-  const inputStyle = "border p-3 w-100 block rounded"
+  const inputStyle = "border-2 p-3 w-100 block rounded-lg placeholder-white "
   return (
-    <div className=" grid place-items-center bg-black-200 min-h-screen">
+    <div className="bg-[url('/resources/bgi.jpg')] bg-cover grid place-items-center bg-black-200 min-h-screen">
       <form onSubmit={handleSubmit} className="flex flex-col items-center space-y-20 ">      
         <h1 className="text-4xl">Form </h1>
         {LabelMaker("text", "name", "Name", formData.name)}
         {LabelMaker("email", "email", "Email ID", formData.email)}
         {LabelMaker("text", "phoneno", "Phone No.", formData.phoneno)}
         {LabelMaker("number", "age", "Age", formData.age, {maxLength:2})}
-        <button type="submit" className="border p-2 bg-blue-600 text-white w-100">
+        <button type="submit" className="border-2 rounded-lg p-2 bg-blue-600 text-white w-100">
           Submit
         </button>
-        <a href="/login" className = "text-blue-500">Are you an Admin? Login</a>
+        <a href="/login" className = "text-white hover:text-blue-300">Are you an Admin? Login</a>
       </form>
       {message && <p className="mt-4">{message}</p>}
     </div>

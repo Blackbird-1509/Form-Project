@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Soham Misra",
+    "email": "sohammisra1509@gmail.com",
+    "age": "17",
+    "phoneno": "6290872806",
+    "submittedAt": "2025-08-02T15:57:55.244Z"
+  },
+  {
+    "name": "Sarthak Khandelwal",
+    "email": "sarthakk2k8@gmail.com",
+    "age": "17",
+    "phoneno": "9888558585",
+    "submittedAt": "2025-08-02T15:59:19.784Z"
+  },
+  {
+    "name": "Rakhesh Singh Jhunjhunwala",
+    "email": "rakeshsinghjhunjhunwala@gmail.com",
+    "age": "25",
+    "phoneno": "9875482318",
+    "submittedAt": "2025-08-03T10:29:39.771Z"
+  },
+  {
+    "name": "Raghav Boyal",
+    "email": "boyalraghav@gmail.com",
+    "age": "25",
+    "phoneno": "9875468212",
+    "submittedAt": "2025-08-03T13:31:07.161Z"
+  }
+]

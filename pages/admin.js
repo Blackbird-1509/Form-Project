@@ -40,11 +40,11 @@ const handleLogout = async (e) => {
 
   }
   return (
-    <div className="flex flex-col items-center p-4">
+    <div className="flex flex-col items-center justify-center min-h-screen p-4">
       <h1 className="text-3xl font-bold mb-4">Submissions</h1>
       {submissions.length === 0 ? 
         <p>No submissions yet.</p>:TableMaker()}
-      <button type="submit" className="bg-blue-500 text-white py-2 px-2 border mt-4" onClick={handleLogout}  >
+      <button type="submit" className="bg-blue-600 text-white py-2 px-2 rounded-lg mt-4" onClick={handleLogout}  >
         Logout
       </button>
     </div>
